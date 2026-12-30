@@ -1,6 +1,6 @@
 
 # Include frontend languages
-*.html linguist-detectable=true
+*.html linguist-detectable=HTML
 *.css linguist-detectable=true
 *.js linguist-detectable=true
 
