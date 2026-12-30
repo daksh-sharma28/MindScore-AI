@@ -1,0 +1,15 @@
+
+# Include frontend languages
+*.html linguist-detectable=true
+*.css linguist-detectable=true
+*.js linguist-detectable=true
+
+# Include Python
+*.py linguist-detectable=true
+
+# Include Jupyter Notebook from language statistics
+*.ipynb linguist-detectable=true
+
+# Exclude model and dataset files
+*.pkl linguist-detectable=false
+*.csv linguist-detectable=false
